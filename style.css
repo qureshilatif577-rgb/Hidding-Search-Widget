@@ -1,0 +1,50 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+
+}
+
+.searchContainer {
+    height: 40px;
+    position: relative;
+}
+
+.searchContainer input {
+    height: 21px;
+    width: 40px;
+    transition: width 0.3s ease;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 11px;
+    outline: none;
+    border: none;
+}
+
+.btn {
+    background-color: #ffff;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border: none;
+    height: 41px;
+    width: 56px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.searchContainer.active .input{
+    width: 240px;
+}
+
+.searchContainer.active .btn{
+    transform: translateX(245px);
+}
